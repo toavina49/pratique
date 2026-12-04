@@ -1,0 +1,114 @@
+
+ 
+   .personnaliser{
+      border:1px solid blue; 
+      color:white; 
+      padding: 8px 16px;
+      display:inline-block;
+      transition: transform 0.3s ease-out;
+      background-color:blue;
+     } 
+    .personnaliser:hover{
+    transform: translateX(15px);
+    } 
+     
+     
+     
+    /*----------------body-------------------------*/ 
+    body{
+      background-color: black;
+ } 
+    /*---------------------------------------------*/
+  
+     
+     
+
+     
+   /*---------------zone--------------------*/  
+   .zonedimg_ecriture{ 
+     display:flex;
+     align-items: center; 
+     gap: 50px;       
+     margin-top: 20px; 
+}
+   .contenue img{ 
+     width:250px;
+     height:auto;
+     transition:transform 0.3s ease-out;
+     margin:50px;
+     border-radius: 50px;
+    } 
+    .contenue img:hover{
+      transform:translateX(18px);
+ }  
+    /*-----------------------------------------
+   
+
+     
+     
+   
+    /*---------------liste-encadre-----------------*/
+      .liste-encadre{
+        display: flex;  /*alahatra cote a cote*/
+      }
+      .liste-encadre li{ 
+        width:fit-content;
+        color: cadetblue; 
+        border: 1px solid cadetblue; 
+        padding: 10px; 
+}
+    /*--------------------------------------------*/  
+    
+    
+     
+     
+
+      
+        /*----------------bio-----------------------*/            
+      .bio p{ 
+           color: aliceblue; 
+          transition: transform 0.3s ease-out;
+      }
+       .bio p:hover{
+           transform: translateX(17px);
+       }
+       /*--------------------------------------------*/
+           
+       
+       
+        
+
+        /*---------projet p---------------*/
+          .projets p{
+            color: aliceblue;
+            font-weight: bold;
+           }
+          .projets{ 
+              display: flex;
+              gap: 15px;
+          }
+          .projets button {
+            width: 160px;        
+            background-color: transparent;
+            color: cadetblue;
+            border: 1px solid cadetblue;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 6px;
+            transition: transform 0.3s ease-out, background-color 0.3s;
+          }
+          .projets button:hover {
+            transform: translateX(10px);
+            background-color: cadetblue;
+            color: black;
+          } 
+         /*--------------------------------------*/ 
+         
+          
+          
+
+
+           
+
+
+           
