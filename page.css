@@ -83,10 +83,12 @@
             color: aliceblue;
             font-weight: bold;
            }
-          .projets{ 
-              display: flex;
-              gap: 15px;
-          }
+        .projets { 
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;              
+}
+
           .projets button {
             width: 80px;        
             background-color: transparent;
