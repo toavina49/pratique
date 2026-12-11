@@ -1,16 +1,79 @@
- h1{
-    transition: transform 0.3s ease-out;
-   color: aliceblue;  
+ * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
- h1:hover{
-     transform: translateX(17px);
-} 
-body{ 
-    background-color:black;
-} 
-h4{  
-    padding-top: 70px;
-    background-color:black;
-     color: azure; 
 
+body {
+    margin: 0;
+    padding: 15px;
+    background-color: #1e1e2e;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    border: 1px solid blue;
+    background-color: greenyellow;
+    color: black;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 320px;
+    margin: 0 auto 20px auto;
+}
+
+.conteneur-calc {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    background-color: #2a2a3d;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid cadetblue;
+}
+
+/* ecran hiafichen ny resultat*/
+#afficher {
+    background-color: #111;
+    color: #00ff88;
+    font-size: 24px;
+    text-align: right;
+    padding: 15px;
+    margin: 0 0 15px 0;
+    border-radius: 8px;
+    min-height: 58px;
+    word-wrap: break-word;
+}
+
+.touches {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.touches button {
+    height: 60px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #3b3b54;
+    color: white;
+}
+
+.touches button:active {
+    transform: scale(0.95);
+}
+
+.btn-ac {
+    background-color: crimson !important;
+}
+
+.btn-egal {
+    background-color: #2e8b57 !important;
+}
+
+.btn-op {
+    background-color: cadetblue !important;
+    color: black !important;
 }
