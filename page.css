@@ -27,7 +27,7 @@
    /*---------------zone--------------------*/  
    .zonedimg_ecriture{ 
      display:flex;
-     align-items: center; 
+     
      gap: 50px;       
      margin-top: 20px; 
 }
