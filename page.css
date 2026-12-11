@@ -29,7 +29,7 @@
      display:flex;
      align-items: center; 
      gap: 50px;       
-     
+     margin-top: 20px;
 }
    .contenue img{ 
      width:250px;
@@ -96,6 +96,7 @@
             cursor: pointer;
             border-radius: 6px;
             transition: transform 0.3s ease-out, background-color 0.3s;
+            margin-right:12px; 
           }
           .projets button:hover {
             transform: translateX(10px);
