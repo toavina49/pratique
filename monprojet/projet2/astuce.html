@@ -6,6 +6,33 @@
 <link rel="stylesheet" href="s.css"> 
 </head>
 <body>  
+
+
+
+
+<div class="barre-retour">
+  <button type="button" id="btn-retour">← Retour</button>
+</div>
+
+<script>
+  document.getElementById("btn-retour").addEventListener("click", function () {
+    if (window.history.length > 1) {
+      window.history.back();
+    } else {
+      
+      window.location.href = "../../index.html";
+    }
+  });
+</script>
+
+
+
+
+
+
+
+
+    
     <h2> public static void main(String[] args)</h2>
 <button id="explication">cliquer ici pour afficher</button> 
 <div id="contene_explication" style="display: none;border:2px solid black;">
