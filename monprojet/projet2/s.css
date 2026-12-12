@@ -12,3 +12,25 @@ h2:hover {
 h1:hover { 
     transform: translatex(17px);
 }
+
+
+h1, h2 {
+    transition: transform 0.3s ease;
+}
+
+
+
+
+h{
+    text-align: center;
+    border: 2px solid #cdd6f4;
+    padding: 15px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+
+
+h:hover {
+    transform: translateX(17px);
+}
