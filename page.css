@@ -107,7 +107,25 @@ box-sizing:border-box;
 }
           
 
+.btn-projet {
+  display: inline-block;
+  width: 150px;
+  text-align: center;
+  text-decoration: none;
+  background-color: transparent;
+  color: cadetblue;
+  border: 1px solid cadetblue;
+  padding: 10px 20px;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease-out, background-color 0.3s;
+}
 
+.btn-projet:hover {
+  transform: translateX(10px);
+  background-color: cadetblue;
+  color: black;
+}
            
 
 
