@@ -21,7 +21,7 @@ h1, h2 {
 
 
 
-h{
+h8{
     text-align: center;
     border: 2px solid #cdd6f4;
     padding: 15px;
@@ -31,6 +31,6 @@ h{
 
 
 
-h:hover {
+h8:hover {
     transform: translateX(17px);
 }
