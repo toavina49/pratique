@@ -1,53 +1,61 @@
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-   <link rel="stylesheet" href="style.css">
+const affiche=document.getElementById("afficher");
+const bouton=document.getElementById("contenues");
 
- </head>
-<body>
-     <div id="afficher"></div>
+  
+bouton.addEventListener("click", function(event){
+const rec_id=event.target.id;       
+     if(rec_id==="1"){  
+         affiche.append(1);
 
-<div id="contenues">
-     <button id="effacer">DEL</button> 
-    <br>
-     <button id="1">1</button>
-     <button id="2">2</button>  
-     <button id="3">3</button>
-     <button id="4">4</button> 
-     <button id="5">5</button> 
-     <button id="6">6</button>
-     <button id="7">7</button> 
-     <button id="8">8</button> 
-     <button id="9">9</button>
-     <button id="+">+</button>
-     <button id="-">-</button> > 
-     <button id="*">*</button>  
-     <button id=".">.</button>
-     <button id="=">=</button>
+     }
+     else if(rec_id==="2"){  
+         affiche.append(2);
+     }
+     else if(rec_id==="3"){  
+        affiche.append(3);
+    }
+    else if(rec_id==="4"){  
+        affiche.append(4);
+    } 
+    else if(rec_id==="5"){  
+        affiche.append(5);
+    }
+    else if(rec_id==="6"){  
+        affiche.append(6);
+    }
+         else if(rec_id==="7"){  
+        affiche.append(7);
+    }
+    else if(rec_id==="8"){  
+        affiche.append(8);
+    } 
+    else if(rec_id==="9"){  
+        affiche.append(9);
+    }
     
-         
- </div>
-  
- <script>
-    document.getElementById("btn-retour").addEventListener("click", function () {
-      if (window.history.length > 1) {
-        window.history.back();
-      } else {
-        // Chemin de secours si la page est ouverte directement
-        window.location.href = "../../index.html";
-      }
-    });
-  </script>
-  
-  
-<div class="barre-retour">
-    <button type="button" id="btn-retour">← Retour</button>
-  </div> 
+    
+    else if(rec_id==="*"){
+        affiche.append("*");
+   }  
+   else if(rec_id==="-"){ 
+       affiche.append("-");
+   }
+   else if(rec_id==="+"){
+       affiche.append("+");
+   } 
+else if(rec_id==="."){ 
+    affiche.append(".");
+}
+    
 
-   
+ 
 
- <script src="calculatrice.js"></script>
- </body>
-</html>
+     else if(rec_id==="effacer"){
+            
+         affiche.lastChild.remove(); 
+    } 
+    else if(rec_id==="="){
+        affiche.textContent=eval(affiche.textContent);
+    }
+     
+  });
