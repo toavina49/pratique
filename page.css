@@ -1,4 +1,4 @@
-/*----------------body-------------------------*/ 
+/*----------------body-------------------------*/  
 body {
     background-color: black;
     color: aliceblue;
@@ -6,7 +6,10 @@ body {
     margin: 20px;
 }
 
-/*----------------header-----------------------*/
+
+     
+ 
+ /*----------------header-----------------------*/
 .personnaliser {
     border: 1px solid blue; 
     color: white; 
@@ -19,7 +22,9 @@ body {
     transform: translateX(15px);
 } 
 
-/*---------------conteneur main + aside--------*/  
+
+  
+ /*---------------conteneur main + aside--------*/  
 .conteneur-principal { 
     display: flex;
     flex-wrap: wrap;
@@ -33,6 +38,10 @@ main {
     min-width: 260px;
 }
 
+ 
+    
+
+  
 /*----------------bio--------------------------*/            
 .bio p { 
     color: aliceblue; 
@@ -42,6 +51,9 @@ main {
     transform: translateX(17px);
 }
 
+
+  
+ 
 /*---------------liste-encadre-----------------*/
 .liste-encadre {
     display: flex; 
@@ -57,7 +69,11 @@ main {
     padding: 10px; 
 }
 
-/*----------------projets----------------------*/
+
+  
+
+ 
+ /*----------------projets----------------------*/
 .projets { 
     display: flex;
     flex-direction: column; 
@@ -88,6 +104,9 @@ main {
     color: black;
 }
 
+ 
+ 
+ 
 /*----------------aside (photo)----------------*/
 .contenue img { 
     width: 220px;
@@ -101,7 +120,11 @@ main {
     transform: translateX(18px);
 }  
 
-/*----------------footer-----------------------*/
+
+  
+ 
+
+ /*----------------footer-----------------------*/
 footer {
     margin-top: 40px;
     padding-top: 15px;
@@ -110,18 +133,3 @@ footer {
     font-size: 0.9rem;
 }
 
-/*----------------iframe (si utilisée)---------*/
-.iframe[name="zone-site"] {
-    display: block; 
-    width: 100%; 
-    max-width: 100%;  
-    height: 85vh;
-    min-height: 550px; 
-    margin-top: 24px; 
-    padding: 8px;
-    border-radius: 20px;  
-    background-color: #1e2030;
-    border: 2px solid #4a5568;
-    box-sizing: border-box; 
-}
-           
