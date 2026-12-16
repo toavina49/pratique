@@ -1,65 +1,61 @@
-let affiche = document.getElementById("afficher");
-let cliquer1 = document.getElementById("clic1");
-let cliquer2 = document.getElementById("clic2");
-let cliquer3 = document.getElementById("clic3"); 
-let cliquer4 = document.getElementById("clic4"); 
-let cliquer5 = document.getElementById("clic5"); 
-let cliquer6 = document.getElementById("clic6"); 
-let cliquer7 = document.getElementById("clic7"); 
-let cliquer8 = document.getElementById("clic8");
-let cliquer9 = document.getElementById("clic9");
-let cliqueplus = document.getElementById("clic+");
-let cliquemoin = document.getElementById("clic-");
-let cliquerfois = document.getElementById("clicx");
-let cliqueegal = document.getElementById("egalite");
+const affiche=document.getElementById("afficher");
+const bouton=document.getElementById("contenues");
+
+  
+bouton.addEventListener("click", function(event){
+const rec_id=event.target.id;       
+     if(rec_id==="1"){  
+         affiche.append(1);
+
+     }
+     else if(rec_id==="2"){  
+         affiche.append(2);
+     }
+     else if(rec_id==="3"){  
+        affiche.append(3);
+    }
+    else if(rec_id==="4"){  
+        affiche.append(4);
+    } 
+    else if(rec_id==="5"){  
+        affiche.append(5);
+    }
+    else if(rec_id==="6"){  
+        affiche.append(6);
+    }
+         else if(rec_id==="7"){  
+        affiche.append(7);
+    }
+    else if(rec_id==="8"){  
+        affiche.append(8);
+    } 
+    else if(rec_id==="9"){  
+        affiche.append(9);
+    }
+    
+    
+    else if(rec_id==="*"){
+        affiche.append("*");
+   }  
+   else if(rec_id==="-"){ 
+       affiche.append("-");
+   }
+   else if(rec_id==="+"){
+       affiche.append("+");
+   } 
+else if(rec_id==="."){ 
+    affiche.append(".");
+}
+    
 
  
- function boutton1() {
-  affiche.innerText += "1";
-}
-function boutton2() {
-    affiche.innerText += "2";
-  }
-  function boutton3() {
-    affiche.innerText += "3";
-  }
-  function boutton4() {
-    affiche.innerText += "4";
-  }
-  function boutton5() {
-    affiche.innerText += "5";
-  }
-  function boutton6() {
-    affiche.innerText += "6";
-  }
-  function boutton7() {
-    affiche.innerText += "7";
-  }
-  function boutton8() {
-    affiche.innerText += "8";
-  }
-  function boutton9() {
-    affiche.innerText += "9";
-  }
-   function boutton_addition(){ 
-    affiche.innerText += "+"; 
-   }      
-   function boutton_multiplier(){ 
-    affiche.innerText += "*"; 
-   }      
-   function calculer() {
-    affiche.innerText = eval(affiche.innerText);
-  }
-   
-cliquer1.addEventListener("click", boutton1);
-cliquer2.addEventListener("click", boutton2);
-cliquer3.addEventListener("click", boutton3); 
-cliquer4.addEventListener("click", boutton4); 
-cliquer5.addEventListener("click", boutton5); 
-cliquer6.addEventListener("click", boutton6); 
-cliquer7.addEventListener("click", boutton7); 
-cliquer8.addEventListener("click", boutton8); 
-cliquer9.addEventListener("click", boutton9); 
-cliqueplus.addEventListener("click",  boutton_addition); 
-cliquerfois.addEventListener("click",boutton_multiplier);
-cliqueegal.addEventListener("click", calculer);
+
+     else if(rec_id==="effacer"){
+            
+         affiche.lastChild.remove(); 
+    } 
+    else if(rec_id==="="){
+        affiche.textContent=eval(affiche.textContent);
+    }
+     
+  });
