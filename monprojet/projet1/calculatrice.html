@@ -7,6 +7,17 @@
 
  </head>
 <body>
+  
+ <script>
+    document.getElementById("btn-retour").addEventListener("click", function () {
+      if (window.history.length > 1) {
+        window.history.back();
+      } else {
+        // Chemin de secours si la page est ouverte directement
+        window.location.href = "../../index.html";
+      }
+    });
+  </script>
      <div id="afficher"></div>
 
 <div id="contenues">
@@ -22,24 +33,14 @@
      <button id="8">8</button> 
      <button id="9">9</button>
      <button id="+">+</button>
-     <button id="-">-</button> > 
+     <button id="-">-</button>  
      <button id="*">*</button>  
      <button id=".">.</button>
      <button id="=">=</button>
     
          
  </div>
-  
- <script>
-    document.getElementById("btn-retour").addEventListener("click", function () {
-      if (window.history.length > 1) {
-        window.history.back();
-      } else {
-        // Chemin de secours si la page est ouverte directement
-        window.location.href = "../../index.html";
-      }
-    });
-  </script>
+
   
   
 <div class="barre-retour">
