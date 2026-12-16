@@ -1,0 +1,33 @@
+img{ 
+width: 100px; 
+height: 100px; 
+border-radius: 50%;
+ text-align: center;
+} 
+ 
+body{
+     background-color:black;
+     text-align: center;
+     color: aliceblue;
+    }
+     #affichedecor{
+          text-align: center;
+     }
+    
+    table{ 
+        margin: auto;
+    } 
+    input{ 
+         border-radius:20% ;
+    } 
+    #enregistrer{ 
+         background-color:paleturquoise;
+    } 
+    #supprimer{
+          background-color: red;
+     } 
+    #ajouter{ 
+         border-radius: 10%; 
+         height: 100px;
+         background-color:burlywood;
+      }
