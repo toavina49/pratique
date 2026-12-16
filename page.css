@@ -1,3 +1,12 @@
+/*----------------body-------------------------*/ 
+body {
+    background-color: black;
+    color: aliceblue;
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+/*----------------header-----------------------*/
 .personnaliser {
     border: 1px solid blue; 
     color: white; 
@@ -10,38 +19,34 @@
     transform: translateX(15px);
 } 
 
-/*----------------body-------------------------*/ 
-body {
-    background-color: black;
-} 
-/*---------------------------------------------*/
-
-/*---------------zone--------------------*/  
-.zonedimg_ecriture { 
+/*---------------conteneur main + aside--------*/  
+.conteneur-principal { 
     display: flex;
     flex-wrap: wrap;
-    align-items: center; 
-    gap: 20px;       
+    align-items: flex-start; 
+    gap: 40px;       
     margin-top: 20px; 
 }
-.contenue img { 
-    width: 220px;
-    max-width:100%;
-    height: auto;
+
+main {
+    flex: 1;
+    min-width: 260px;
+}
+
+/*----------------bio--------------------------*/            
+.bio p { 
+    color: aliceblue; 
     transition: transform 0.3s ease-out;
-    margin: 10px;
-    border-radius: 50px;
-} 
-.contenue img:hover {
-    transform: translateX(18px);
-}  
-/*-----------------------------------------*/
+}
+.bio p:hover {
+    transform: translateX(17px);
+}
 
 /*---------------liste-encadre-----------------*/
 .liste-encadre {
     display: flex; 
-   flex-wrap:wrap;
-     gap: 10px;
+    flex-wrap: wrap;
+    gap: 10px;
     list-style: none;
     padding: 0;
 }
@@ -51,82 +56,72 @@ body {
     border: 1px solid cadetblue; 
     padding: 10px; 
 }
-/*--------------------------------------------*/  
 
-/*----------------bio-----------------------*/            
-.bio p { 
-    color: aliceblue; 
-    transition: transform 0.3s ease-out;
+/*----------------projets----------------------*/
+.projets { 
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    margin-top: 25px;
 }
-.bio p:hover {
-    transform: translateX(17px);
-}
-/*--------------------------------------------*/
-
-/*---------projet p---------------*/
 .projets p {
     color: aliceblue;
     font-weight: bold;
     margin: 0;
 }
-.projets { 
-    display: flex;
-    flex-direction: column; 
-    gap: 15px;              
-}
-.projets button {
-    width: 150px;        
+.btn-projet {
+    display: inline-block;
+    width: 150px;
+    text-align: center;
+    text-decoration: none;
     background-color: transparent;
     color: cadetblue;
     border: 1px solid cadetblue;
     padding: 10px 20px;
-    cursor: pointer;
     border-radius: 6px;
+    box-sizing: border-box;
     transition: transform 0.3s ease-out, background-color 0.3s;
 }
-.projets button:hover {
+.btn-projet:hover {
     transform: translateX(10px);
     background-color: cadetblue;
     color: black;
+}
+
+/*----------------aside (photo)----------------*/
+.contenue img { 
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease-out;
+    margin: 10px;
+    border-radius: 50px;
 } 
-/*--------------------------------------*/
- 
-         
-.iframe[name="zone-site"]{
-display:block; 
-width:100%; 
-max-width:100%;  
-height:85vh;
-min-height:550px; 
-margin-top:24px; 
-padding:8px;
-border-radius:20px;  
-background-color:#1e2030;
-border: 2px solid #4a5568;
-box-sizing:border-box; 
-}
-          
+.contenue img:hover {
+    transform: translateX(18px);
+}  
 
-.btn-projet {
-  display: inline-block;
-  width: 150px;
-  text-align: center;
-  text-decoration: none;
-  background-color: transparent;
-  color: cadetblue;
-  border: 1px solid cadetblue;
-  padding: 10px 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: transform 0.3s ease-out, background-color 0.3s;
+/*----------------footer-----------------------*/
+footer {
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    color: #aaa;
+    font-size: 0.9rem;
 }
 
-.btn-projet:hover {
-  transform: translateX(10px);
-  background-color: cadetblue;
-  color: black;
+/*----------------iframe (si utilisée)---------*/
+.iframe[name="zone-site"] {
+    display: block; 
+    width: 100%; 
+    max-width: 100%;  
+    height: 85vh;
+    min-height: 550px; 
+    margin-top: 24px; 
+    padding: 8px;
+    border-radius: 20px;  
+    background-color: #1e2030;
+    border: 2px solid #4a5568;
+    box-sizing: border-box; 
 }
-           
-
-
            
